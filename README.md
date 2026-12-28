@@ -5,7 +5,7 @@
 
 <p align="center">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%2F11-2f5d3a">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-2f5d3a">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-2f5d3a">
   <img alt="Offline" src="https://img.shields.io/badge/works-offline-2f5d3a">
 </p>
 
@@ -20,6 +20,8 @@ Libroshire is a Windows desktop app that keeps your whole reading life in one pl
 ## Features
 
 - **Library**: statuses (Reading, Read, On hold, Planned), covers and search.
+- **Bookshelf view**: your books as spines on shelves, in colours taken from their covers. Drag them into your own order.
+- **Home page with a cat**: an optional cosy style with your books on the windowsill and your reading week.
 - **Reviews with a scrapbook**: rating, thoughts, favourite quotes, stickers and clippings on each book page.
 - **Reader**: EPUB and PDF, table of contents, coloured highlights, copying quotes.
 - **Reading timer** and yearly statistics: books, pages, streak, records.
@@ -28,6 +30,22 @@ Libroshire is a Windows desktop app that keeps your whole reading life in one pl
 
 <p align="center">
   <img src="screenshots/readme/en/04-themes-collage.png" alt="Four themes in light and dark" width="900">
+</p>
+
+### Home page with a cat
+
+<p align="center">
+  <img src="screenshots/readme/en/02-home-cat-moss-light.png" alt="Home page with a ginger cat on the windowsill" width="900">
+</p>
+
+<p align="center">
+  <img src="screenshots/readme/en/03-home-cat-polaris-dark.png" alt="The same window at night in dark mode" width="900">
+</p>
+
+### Bookshelf
+
+<p align="center">
+  <img src="screenshots/readme/en/05-bookshelf-moss-light.png" alt="Library as book spines on shelves" width="900">
 </p>
 
 ### Reviews and scrapbook
@@ -50,7 +68,7 @@ Libroshire is a Windows desktop app that keeps your whole reading life in one pl
 
 ## Installation
 
-1. Open [**Releases**](../../releases) and download `Libroshire-Setup-1.0.0.exe`.
+1. Open [**Releases**](../../releases) and download `Libroshire-Setup-1.1.0.exe`.
 2. Run the installer and choose a folder (a `Libroshire` subfolder is created by default).
 3. Done: the app appears in the Start menu.
 
