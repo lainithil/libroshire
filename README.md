@@ -5,7 +5,7 @@
 
 <p align="center">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%2F11-2f5d3a">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-2f5d3a">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.2.0-2f5d3a">
   <img alt="Offline" src="https://img.shields.io/badge/works-offline-2f5d3a">
 </p>
 
@@ -20,13 +20,14 @@ Libroshire is a Windows desktop app that keeps your whole reading life in one pl
 ## Features
 
 - **Library**: statuses (Reading, Read, On hold, Planned), covers and search.
+- **Quick add**: put a book on your shelf with just a title and write the review whenever you like.
 - **Bookshelf view**: your books as spines on shelves, in colours taken from their covers. Drag them into your own order.
 - **Home page with a cat**: an optional cosy style with your books on the windowsill and your reading week.
 - **Reviews with a scrapbook**: rating, thoughts, favourite quotes, stickers and clippings on each book page.
 - **Reader**: EPUB and PDF, table of contents, coloured highlights, copying quotes.
 - **Reading timer** and yearly statistics: books, pages, streak, records.
 - **4 themes × light/dark × regular/glass**, interface in English and Russian.
-- **Export and import** of your library as a single file.
+- **Export and import** of your library as a single file, including your shelf arrangement and favourite book.
 
 <p align="center">
   <img src="screenshots/readme/en/04-themes-collage.png" alt="Four themes in light and dark" width="900">
@@ -68,7 +69,7 @@ Libroshire is a Windows desktop app that keeps your whole reading life in one pl
 
 ## Installation
 
-1. Open [**Releases**](../../releases) and download `Libroshire-Setup-1.1.0.exe`.
+1. Open [**Releases**](../../releases) and download `Libroshire-Setup-1.2.0.exe`.
 2. Run the installer and choose a folder (a `Libroshire` subfolder is created by default).
 3. Done: the app appears in the Start menu.
 
